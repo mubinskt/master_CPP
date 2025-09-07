@@ -39,3 +39,24 @@
 
 # debug information files
 *.dwo
+
+# Visual Studio folders and files
+.vs/
+*.suo
+*.user
+*.db
+*.opendb
+*.ipch/
+*.VC.db*
+*.VC.opendb
+
+# Build output folders
+Debug/
+x64/
+*.log
+*.tlog/
+*.lastbuildstate
+*.recipe
+
+# Other
+*.sqlite
