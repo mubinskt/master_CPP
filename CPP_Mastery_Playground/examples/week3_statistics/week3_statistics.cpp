@@ -2,10 +2,29 @@
 //
 
 #include <iostream>
+#include"statistics.h"
+#include <vector>
+#include <list>
+#include <string>
 
 int main()
 {
     std::cout << "Hello World!\n";
+
+    std::vector<int> v = { 1,2,3,4,5,6 };
+    Statistics<std::vector<int>> stat_v(v);
+
+    std::cout << stat_v.mean() << std::endl;
+    std::cout << stat_v.median() << std::endl;
+
+    /*std::vector<std::string> l = { "sds","sd"};
+    Statistics<std::vector<std::string>> stat_i(l);*/
+
+    /*std::list<double> l = { 1,2,3,4,5,6 };
+    Statistics<std::list<double>> stat_i(l);
+
+    std::cout << stat_i.mean() << std::endl;
+    std::cout << stat_i.median() << std::endl;*/
 }
 
 // Run program: Ctrl + F5 or Debug > Start Without Debugging menu
