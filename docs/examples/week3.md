@@ -36,3 +36,40 @@ std::cout << stats_l.mode() << std::endl;
 // Variadic sum
 auto s = variadic_sum(1, 2, 3, 4.5); // returns 10.5
 ```
+
+# Week 3 Learnings & Progress
+
+## Concepts Practiced
+
+- **Function Templates:**  
+  Created generic functions for statistics and sum, supporting multiple numeric types.
+
+- **Class Templates:**  
+  Built a `Statistics` class that works with any STL container (e.g., `std::vector`, `std::list`).
+
+- **Type Traits & SFINAE:**  
+  Used `std::enable_if` and type traits to restrict templates to arithmetic types.
+
+- **Iterators:**  
+  Accessed container elements generically using iterators and range-based for loops.
+
+- **STL Algorithms:**  
+  Applied `std::sort`, `std::accumulate`, and other algorithms for calculations.
+
+- **Tag Dispatching:**  
+  Differentiated logic for sorting based on container type (`std::list` vs. `std::vector`).
+
+- **Exception Safety:**  
+  Considered empty containers and type restrictions for robust code.
+
+- **Variadic Templates:**  
+  Implemented a function to sum any number of arguments.
+
+---
+
+## Progress
+
+- Practiced generic programming and template specialization.
+- Improved understanding of STL containers and their differences.
+- Learned how to write type-safe, reusable code for statistics.
+- Explored advanced template techniques for real

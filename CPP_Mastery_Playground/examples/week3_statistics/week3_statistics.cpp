@@ -11,7 +11,7 @@ int main()
 {
     std::cout << "Hello World!\n";
 
-    std::vector<int> v = { 1,2,3,4,5,6 };
+    std::vector<int> v = { 31,22,43,54,15,26 };
     Statistics<std::vector<int>> stat_v(v);
 
     std::cout << stat_v.mean() << std::endl;
@@ -20,11 +20,11 @@ int main()
     /*std::vector<std::string> l = { "sds","sd"};
     Statistics<std::vector<std::string>> stat_i(l);*/
 
-    /*std::list<double> l = { 1,2,3,4,5,6 };
+    std::list<double> l = { 31,22,13,14,25,36 };
     Statistics<std::list<double>> stat_i(l);
 
     std::cout << stat_i.mean() << std::endl;
-    std::cout << stat_i.median() << std::endl;*/
+    std::cout << stat_i.median() << std::endl;
 }
 
 // Run program: Ctrl + F5 or Debug > Start Without Debugging menu

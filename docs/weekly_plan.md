@@ -47,7 +47,8 @@
 
 ### Week 9: Advanced Topics & Interview Prep
 - [ ] Template metaprogramming, CRTP, type traits
-- [ ] Expression templates, policy-based design
+- [ ] Tag dispatching and policy-based design
+- [ ] Expression templates
 - [ ] Custom allocators, memory pools
 - [ ] Networking, serialization, interfacing with C
 
